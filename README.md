@@ -8,6 +8,8 @@
 
 # Annotation Mono
 
+> **Unofficial fork with Cyrillic.** Adds 98 Cyrillic letters (Russian, Ukrainian, Belarusian, Bulgarian, Serbian, Macedonian) in all weights, oblique and italic. The original glyphs by Qwerasd are unchanged. The Cyrillic was drawn with code and AI assistance. License: OFL 1.1, same as the original.
+
 Annotation Mono is a lovingly crafted handwriting-style monospace font.
 
 Annotation Mono is an idealized handwriting; using letter forms inspired
