@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni0451.ital" format="2">
+  <advance width="500"/>
+  <outline>
+    <component base="uni0435.ital"/>
+    <component base="dieresiscomb" xOffset="446.41" yOffset="-200"/>
+  </outline>
+</glyph>

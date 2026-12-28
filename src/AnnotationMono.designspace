@@ -581,6 +581,48 @@
       <sub name="zdotaccent" with="zdotaccent.ital" />
       <sub name="zdotbelow" with="zdotbelow.ital" />
       <sub name="zmacronbelow" with="zmacronbelow.ital" />
+      <sub name="uni0430" with="uni0430.ital" />
+      <sub name="uni0432" with="uni0432.ital" />
+      <sub name="uni0433" with="uni0433.ital" />
+      <sub name="uni0434" with="uni0434.ital" />
+      <sub name="uni0435" with="uni0435.ital" />
+      <sub name="uni0438" with="uni0438.ital" />
+      <sub name="uni0439" with="uni0439.ital" />
+      <sub name="uni043A" with="uni043A.ital" />
+      <sub name="uni043B" with="uni043B.ital" />
+      <sub name="uni043C" with="uni043C.ital" />
+      <sub name="uni043F" with="uni043F.ital" />
+      <sub name="uni0440" with="uni0440.ital" />
+      <sub name="uni0441" with="uni0441.ital" />
+      <sub name="uni0442" with="uni0442.ital" />
+      <sub name="uni0443" with="uni0443.ital" />
+      <sub name="uni0445" with="uni0445.ital" />
+      <sub name="uni0446" with="uni0446.ital" />
+      <sub name="uni0447" with="uni0447.ital" />
+      <sub name="uni0448" with="uni0448.ital" />
+      <sub name="uni0449" with="uni0449.ital" />
+      <sub name="uni0450" with="uni0450.ital" />
+      <sub name="uni0451" with="uni0451.ital" />
+      <sub name="uni0453" with="uni0453.ital" />
+      <sub name="uni0455" with="uni0455.ital" />
+      <sub name="uni0456" with="uni0456.ital" />
+      <sub name="uni0457" with="uni0457.ital" />
+      <sub name="uni0458" with="uni0458.ital" />
+      <sub name="uni045B" with="uni045B.ital" />
+      <sub name="uni045C" with="uni045C.ital" />
+      <sub name="uni045D" with="uni045D.ital" />
+      <sub name="uni045E" with="uni045E.ital" />
+      <sub name="uni0431" with="uni0431.ital" />
+      <sub name="uni0436" with="uni0436.ital" />
+      <sub name="uni0437" with="uni0437.ital" />
+      <sub name="uni043D" with="uni043D.ital" />
+      <sub name="uni0444" with="uni0444.ital" />
+      <sub name="uni044A" with="uni044A.ital" />
+      <sub name="uni044B" with="uni044B.ital" />
+      <sub name="uni044C" with="uni044C.ital" />
+      <sub name="uni044D" with="uni044D.ital" />
+      <sub name="uni044E" with="uni044E.ital" />
+      <sub name="uni044F" with="uni044F.ital" />
     </rule>
   </rules>
   <instances>

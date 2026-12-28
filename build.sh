@@ -44,6 +44,9 @@ fontmake -f -m ./build/AnnotationMono.designspace \
   --fea-include-dir ./src/features/ \
   --output-dir ./dist/variable -o variable
 
+# Make ss02 and cv01-cv05 work in the static italic fonts.
+python3 scripts/fix_italic_features.py dist
+
 # Fix GASP table to ensure quality rasterization in more scenarios.
 find ./dist/otf/*.otf -print0 | xargs -0 -I {} gftools fix-nonhinting --no-backup {} {}
 find ./dist/ttf/*.ttf -print0 | xargs -0 -I {} gftools fix-nonhinting --no-backup {} {}
